@@ -1,0 +1,17 @@
+/HestiaAndSSH.md
+/.env
+/storage/database.json
+/storage/*.bak*
+*.bak-*
+
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+/assets/uploads/*
+!/assets/uploads/.gitkeep
+/storage/*.lock
+/storage/logs/*
+/.idea/
+/.vscode/
+*.log
+Thumbs.db
+.DS_Store

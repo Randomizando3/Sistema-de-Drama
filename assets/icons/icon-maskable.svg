@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="DramaFlix">
+  <defs>
+    <linearGradient id="g" x1="48" y1="48" x2="464" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e50914"/>
+      <stop offset=".55" stop-color="#b20710"/>
+      <stop offset="1" stop-color="#7f0d1b"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#050505"/>
+  <circle cx="256" cy="256" r="222" fill="url(#g)"/>
+  <path d="M205 161v190l164-95-164-95Z" fill="#fff"/>
+  <path d="M128 126h256" stroke="#fff" stroke-width="28" stroke-linecap="round" opacity=".35"/>
+  <path d="M128 386h256" stroke="#fff" stroke-width="28" stroke-linecap="round" opacity=".24"/>
+</svg>

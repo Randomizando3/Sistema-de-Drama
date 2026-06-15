@@ -1,0 +1,26 @@
+{
+    "name": "DramaFlix PWA",
+    "short_name": "DramaFlix",
+    "description": "Webapp PWA para catálogo de dramas, episódios VIP e recompensas.",
+    "start_url": "index.php",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#050505",
+    "theme_color": "#09090B",
+    "orientation": "portrait",
+    "lang": "pt-BR",
+    "icons": [
+        {
+            "src": "assets/icons/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "assets/icons/icon-maskable.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        }
+    ]
+}
